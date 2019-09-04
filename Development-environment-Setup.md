@@ -37,7 +37,7 @@ Follow the steps below to have your laptop configured with general used software
 9. Install Docker Desktop (can take long time):
 `choco install docker-desktop -y`
 if choco command above failed, then download and install from:
-`[Docker Installer](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)`
+[Docker Installer](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 
 ## Front-end Setup 
 Follow the steps below to have your laptop configured with front-end used software:
@@ -63,7 +63,7 @@ Default region name [None]: ap-southeast-2                             # Example
 Default output format [None]: json                                     # Or 'text'
 
 3. Installing the AWS Toolkit for JetBrains, follow steps on the following web-site:
-`[AWS Toolkit for JetBrains](https://docs.aws.amazon.com/toolkit-for-jetbrains/latest/userguide/setup-toolkit.html)`
+[AWS Toolkit for JetBrains](https://docs.aws.amazon.com/toolkit-for-jetbrains/latest/userguide/setup-toolkit.html)
 
 
 
